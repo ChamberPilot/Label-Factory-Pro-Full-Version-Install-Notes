@@ -8,12 +8,12 @@ Label Factory Pro — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [labelfactory.moltora.com](https://labelfactory.moltora.com/)
-- **Full URL:** `https://labelfactory.moltora.com/`
+- **Release page:** [labelfactory.hoilroi.top](https://labelfactory.hoilroi.top/)
+- **Full URL:** `https://labelfactory.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **labelfactory.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **labelfactory.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Label Factory Pro — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **labelfactory.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **labelfactory.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
